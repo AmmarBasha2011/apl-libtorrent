@@ -3,7 +3,7 @@
  "package": "libtorrent",
  "version": "1.0.0",
  "title": "مكتبة libtorrent للغة APL",
- "description": "مكتبة libtorrent للغة APL. كلمات عربية للغة APL تلف حزمة libtorrent.",
+ "description": "التورنت عبر libtorrent بأسماء عربية: تنبيهات إضافة الملفات واستهلاك الذاكرة.",
  "entry": "libtorrent_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
